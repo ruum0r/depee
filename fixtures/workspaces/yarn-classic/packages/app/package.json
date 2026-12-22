@@ -5,7 +5,7 @@
   "dependencies": {
     "@fx/lib": "1.0.0",
     "ms": "^2.0.0",
-    "semver": "^6.0.0"
+    "semver": "^6.3.2"
   },
   "devDependencies": {
     "chalk": "^4.0.0"
